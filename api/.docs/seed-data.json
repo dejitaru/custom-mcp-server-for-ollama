@@ -1,0 +1,50 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john.doe@example.com",
+      "created_at": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane.smith@example.com",
+      "created_at": "2023-01-02T00:00:00Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Product A",
+      "price": 29.99,
+      "stock": 100,
+      "created_at": "2023-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Product B",
+      "price": 49.99,
+      "stock": 50,
+      "created_at": "2023-01-02T00:00:00Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "product_id": 1,
+      "quantity": 2,
+      "total_price": 59.98,
+      "created_at": "2023-01-03T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "product_id": 2,
+      "quantity": 1,
+      "total_price": 49.99,
+      "created_at": "2023-01-04T00:00:00Z"
+    }
+  ]
+}
